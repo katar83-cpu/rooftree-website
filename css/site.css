@@ -1,0 +1,603 @@
+/*
+  Rooftree website styles. One file for every page.
+
+  Sections:
+  1. Font (Inter, self-hosted from /fonts)
+  2. Colours (light, then dark mode)
+  3. Base text and layout
+  4. Header, logo and navigation
+  5. Page content (home, features, notices)
+  6. Footer
+  7. Reduced motion
+
+  Colours come from the logo work: teal #0E6B63, ink #12302D,
+  timber #A8561B, paper #F3F0E8 and white. Dark mode uses lighter tints
+  of teal and the app icon's amber leaf so text keeps enough contrast.
+*/
+
+/* 1. Font ---------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap; /* show text in a system font until Inter has loaded */
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. Colours ------------------------------------------------------------- */
+
+:root {
+  color-scheme: light dark;
+
+  --teal: #0E6B63;
+  --ink: #12302D;
+  --timber: #A8561B;
+  --paper: #F3F0E8;
+  --white: #FFFFFF;
+
+  --bg: var(--paper);
+  --surface: var(--white);
+  --text: var(--ink);
+  --muted: #3D5552;        /* 7:1 on paper */
+  --link: var(--teal);     /* 5.6:1 on paper */
+  --wordmark-roof: var(--ink);
+  --wordmark-tree: var(--teal);
+  --mark: var(--teal);
+  --leaf: var(--timber);
+  --line: #D9D3C4;
+  --notice-bg: #FBEFE3;
+  --notice-line: var(--timber);
+  --focus: var(--timber);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0F2624;
+    --surface: #163532;
+    --text: var(--paper);
+    --muted: #C9D3CF;
+    --link: #6CC5BA;
+    --wordmark-roof: var(--paper);
+    --wordmark-tree: #6CC5BA;
+    --mark: #6CC5BA;
+    --leaf: #F2B26B;
+    --line: #2C4D49;
+    --notice-bg: #33261A;
+    --notice-line: #F2B26B;
+    --focus: #F2B26B;
+  }
+}
+
+/* 3. Base ---------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word; /* long email addresses and URLs wrap at 360 px */
+}
+
+.wrap {
+  width: 100%;
+  max-width: 64rem; /* header, footer and wide sections */
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: 2rem 0 0.75rem;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-top: 1.5rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 1rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2rem 0;
+}
+
+/* Skip link: hidden off-screen until a keyboard user tabs to it. */
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -10rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--focus);
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* 4. Header -------------------------------------------------------------- */
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.logo .mark {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+}
+
+.mark-stroke {
+  stroke: var(--mark);
+}
+
+.mark-leaf {
+  fill: var(--leaf);
+}
+
+.wordmark {
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.wordmark .roof {
+  color: var(--wordmark-roof);
+}
+
+.wordmark .tree {
+  color: var(--wordmark-tree);
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav li + li {
+  margin-top: 0;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding: 0.35rem 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+/* 5. Content ------------------------------------------------------------- */
+
+main {
+  padding-bottom: 3rem;
+}
+
+.lead {
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+/* Home page: the logo lockup (mark, wordmark, tagline). */
+.hero {
+  text-align: center;
+  padding: 2.5rem 0 1rem;
+}
+
+.hero .mark {
+  width: 6rem;
+  height: 6rem;
+}
+
+.hero h1 {
+  margin: 0.25rem 0 0.5rem;
+}
+
+.hero .wordmark {
+  font-size: 3.25rem;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--link);
+  border-radius: 999px;
+  font-weight: 700;
+  color: var(--link);
+}
+
+/* Lists of points, each with a small icon (home and features pages). */
+.points {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+}
+
+.points > li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1.1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.points > li + li {
+  margin-top: 0.75rem;
+}
+
+.points h2,
+.points h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.points p:last-child {
+  margin-bottom: 0;
+}
+
+.icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  margin-top: 0.1rem;
+  fill: none;
+  stroke: var(--mark);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.label {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0.05rem 0.5rem;
+  border: 1px solid var(--notice-line);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+/* Boxed notes: draft warnings, the support privacy note. */
+.notice {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--notice-bg);
+  border-left: 4px solid var(--notice-line);
+  border-radius: 0.25rem;
+}
+
+.notice p:last-child {
+  margin-bottom: 0;
+}
+
+.notice strong:first-child {
+  display: block;
+}
+
+blockquote {
+  margin: 0 0 1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--line);
+}
+
+.email {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* Privacy policy page: the generated text and its placeholders. */
+.policy-meta {
+  color: var(--muted);
+}
+
+.policy mark {
+  background: var(--notice-bg);
+  color: var(--text);
+  outline: 2px dashed var(--notice-line);
+}
+
+/* 6. Footer -------------------------------------------------------------- */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.5rem 0 2rem;
+  font-size: 0.95rem;
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.site-footer li + li {
+  margin-top: 0;
+}
+
+.site-footer a {
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Bigger headings only where there is room. */
+@media (min-width: 40rem) {
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero .wordmark {
+    font-size: 4rem;
+  }
+}
+
+/* 7. Reduced motion ------------------------------------------------------ */
+/* The site has no animation today; this keeps it that way for anyone who
+   asks their device for less motion, if any is added later. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* The skip link moves focus to <main>; no outline around the whole page. */
+main:focus {
+  outline: none;
+}
+
+/* Narrow phones (under about 400 px): give the text in cards more room. */
+@media (max-width: 25rem) {
+  .points > li {
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .icon {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+}
+
+/* 8. Wider layout (added for the grouped Features page) ------------------ */
+
+/* Text stays at a comfortable line length (about 70 characters) even though
+   the page frame is wider. Sections marked "wide" use the full width. */
+main .wrap > :not(.wide) {
+  max-width: 46rem;
+}
+
+/* Hidden on screen but read by screen readers (keeps the heading order). */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Cards in a grid: one column on phones, two (or three) on wide screens.
+   At 200% zoom a laptop screen counts as narrow, so it gets one column. */
+.points.grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.points.grid > li + li {
+  margin-top: 0;
+}
+
+@media (min-width: 48rem) {
+  .points.cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .points.cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.feature-group {
+  margin-top: 2.5rem;
+}
+
+.feature-group h2 {
+  margin-bottom: 0.25rem;
+}
+
+/* Home page: "Private by design" list with drawn tick marks. */
+.ticks {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem 2rem;
+}
+
+.ticks li + li {
+  margin-top: 0;
+}
+
+.ticks li {
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.ticks li::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.3em;
+  width: 0.45rem;
+  height: 0.8rem;
+  border: solid var(--mark);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+@media (min-width: 40rem) {
+  .ticks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .ticks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Privacy policy: table of contents made by tools/sync-privacy.ps1. */
+.toc {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.toc h2 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc ol ol {
+  padding-left: 1.25rem;
+  margin-top: 0.25rem;
+}
+
+.toc li + li {
+  margin-top: 0.25rem;
+}
+
+.toc a {
+  display: inline-block;
+  padding: 0.1rem 0;
+}
+
+/* Home page: the one-line description under the tagline, centred. */
+.hero-lead {
+  max-width: 36rem;
+  margin: 0 auto 1.25rem;
+}
+
+.after-groups {
+  margin-top: 2.5rem;
+}

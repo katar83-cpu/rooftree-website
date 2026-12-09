@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Rooftree">
+  <g fill="none" stroke="#0E6B63" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 64 L60 30 L104 64" stroke-width="10"/>
+    <path d="M30 56 V100 H90 V56" stroke-width="8"/>
+  </g>
+  <path d="M60 28 C58 14 70 4 88 6 C88 20 76 30 60 28 Z" fill="#A8561B"/>
+</svg>
