@@ -25,8 +25,8 @@
   <link rel="stylesheet" href="css/site.css">
   <!--
     GENERATED FILE: do not edit by hand.
-    Made by tools/sync-privacy.ps1 from the app repo's "Rooftree Privacy Policy v1.1.md"
-    (SHA-256 d8c7801d2f4fc124a4ea207c9763cb44d78737946bcca344cf5416150733a404).
+    Made by tools/sync-privacy.ps1 from the app repo's "Rooftree Privacy Policy v1.2.md"
+    (SHA-256 8d8bc0a399c10cbbfbbe781ad9c85997ae26d95b0f7fce93cef4e551627f6b05).
     To change the policy, edit that file in the app repo, then run:
       pwsh tools/sync-privacy.ps1
   -->
@@ -61,10 +61,10 @@
     <div class="wrap">
       <article class="policy">
         <h1 id="rooftree-privacy-policy">Rooftree – Privacy Policy</h1>
-        <p class="policy-meta">Version 1.1. Last revised 9 December 2026.</p>
-        <p><strong>Version:</strong> 1.1<br />
-        <strong>Last revised:</strong> 9 December 2026<br />
-        <strong>Effective date:</strong> 9 December 2026<br />
+        <p class="policy-meta">Version 1.2. Last revised 10 December 2026.</p>
+        <p><strong>Version:</strong> 1.2<br />
+        <strong>Last revised:</strong> 10 December 2026<br />
+        <strong>Effective date:</strong> 10 December 2026<br />
         <strong>Application:</strong> Rooftree (uk.rooftree.app)<br />
         <strong>Website:</strong> <a href="https://rooftree.uk">https://rooftree.uk</a><br />
         <strong>Privacy contact:</strong> privacy@rooftree.uk</p>
@@ -237,11 +237,32 @@
         </ul>
         <p>A full backup is intended to preserve application information for recovery purposes. It is not intended to be a privacy-filtered property handover file.</p>
         <h3 id="backup-and-export-security">5.2 Backup and export security</h3>
-        <p>Rooftree backup files are not independently encrypted or password-protected by Rooftree.</p>
-        <p>Exported records and handover files should likewise not be assumed to have independent encryption or access protection unless the relevant feature explicitly states otherwise.</p>
+        <h4 id="passphrase-protected-backups">Passphrase-protected backups</h4>
+        <p>When you create a backup, Rooftree offers to protect it with a passphrase that you choose. This option is selected by default. The passphrase must be at least 10 characters long.</p>
+        <p>A protected backup file is encrypted by Rooftree on your device before you save it, using the passphrase you enter. To restore or check a protected backup, you must enter the same passphrase.</p>
+        <p>Rooftree does not store your passphrase. It is not saved on your device, not written into the backup file, not recorded in application logs and not sent anywhere. The offline release of Rooftree does not request internet access (see section 9.3), and the developer has no copy of your passphrase. You are asked for the passphrase each time you create or open a protected backup.</p>
+        <p>On the pages where you enter a passphrase, Rooftree asks your keyboard to turn off suggestions, autocorrect and learning from what you type, turns off autofill for the passphrase boxes, and blocks screenshots of those pages (they also appear blank in the list of recent apps). Rooftree cannot control what your keyboard or other applications on your device do.</p>
+        <p><strong>If you forget or lose the passphrase, the protected backup cannot be opened by anyone, including the developer.</strong> Rooftree cannot recover or reset a passphrase. We recommend writing it down and keeping it somewhere safe, separate from your device. Before your first protected backup, Rooftree asks you to confirm that you understand this.</p>
+        <p>After creating a protected backup, Rooftree opens it again with your passphrase and checks it before reporting that the backup was created. If that check fails, the file is deleted and you are told.</p>
+        <p>While a protected backup is being created, Rooftree briefly holds an unencrypted copy of the backup in its private application storage on your device: the backup before it is encrypted, and the copy it opens again for the check. Each is deleted as soon as that step is finished, or straight away if the backup is cancelled or fails. If the application is closed unexpectedly while a backup is being created, anything left over from creating it is deleted the next time Rooftree starts.</p>
+        <p>When you open a protected backup to check or restore it, Rooftree creates a temporary unencrypted copy in its private application storage on your device. That copy is deleted when you leave the check or restore, and any copy left behind (for example, if the application is closed unexpectedly) is deleted the next time Rooftree starts.</p>
+        <p>Passphrase protection protects the contents of the backup file. It does not:</p>
+        <ul>
+        <li>Protect against someone who knows or correctly guesses your passphrase.</li>
+        <li>Hide the file's name, which includes the date it was created, or its size.</li>
+        <li>Protect information while it is stored on your device, in Rooftree itself (see section 13).</li>
+        <li>Apply to property handover packs or other exported files.</li>
+        </ul>
+        <h4 id="unprotected-backups">Unprotected backups</h4>
+        <p>You may choose to create a backup without a passphrase. Rooftree shows a warning before you do so.</p>
+        <p><strong>An unprotected backup is not encrypted or password-protected by Rooftree. Anyone who obtains the file can read everything in it,</strong> including private notes and photographs with their original location information.</p>
+        <p><strong>Backups created with earlier versions of Rooftree are not protected.</strong> They remain unprotected, can still be restored, and remain readable by anyone who obtains the file. Rooftree cannot add protection to an existing backup file; to replace one, create a new protected backup and delete the older file yourself.</p>
+        <h4 id="exports-and-handover-files">Exports and handover files</h4>
+        <p>Exported records and property handover files are not encrypted or password-protected by Rooftree unless the relevant feature explicitly states otherwise.</p>
+        <h4 id="general">General</h4>
         <p>Your device or chosen storage provider may provide additional security or encryption independently of Rooftree.</p>
-        <p>Backup and export files may contain personal, confidential or otherwise sensitive information. Anyone who obtains access to an unprotected file may potentially access its contents.</p>
-        <p>We recommend storing these files securely, restricting access to them and using appropriate encryption or other protection where necessary.</p>
+        <p>Backup and export files may contain personal, confidential or otherwise sensitive information. Anyone who obtains access to an unprotected file, or to a protected file and its passphrase, may access its contents.</p>
+        <p>We recommend storing these files securely, restricting access to them and using passphrase protection or other appropriate protection where necessary.</p>
         <p>You should review the contents of exported information before sharing it and select storage destinations appropriate to its sensitivity.</p>
         <h2 id="property-handovers-and-imported-information">6. Property handovers and imported information</h2>
         <p>Rooftree allows property information to be transferred between users, including when ownership or responsibility for a property changes.</p>
@@ -396,7 +417,8 @@
         <p>Application-managed information benefits from the storage and access protections provided by the operating system, where applicable.</p>
         <p>Rooftree also uses local data and file integrity mechanisms to support application reliability.</p>
         <p>These mechanisms are not equivalent to encryption, authentication of the original information or independent verification of its accuracy.</p>
-        <p>Rooftree does not claim to provide independent application-level encryption of its database, photographs or documents.</p>
+        <p>Rooftree does not claim to provide independent application-level encryption of its database, photographs or documents as they are stored on your device.</p>
+        <p>Backup files can be protected with a passphrase you choose, in which case Rooftree encrypts the backup file before it is saved (see section 5.2). Unprotected backups, backups created with earlier versions of Rooftree and handover files are not encrypted by Rooftree.</p>
         <p>The security of locally stored information may be affected by factors including:</p>
         <ul>
         <li>Device security settings and screen locks.</li>
@@ -430,6 +452,7 @@
         <p>Information removed or replaced in the active application database may therefore remain within an existing backup or recovery copy.</p>
         <p>Restoring an older backup may reintroduce information that was subsequently deleted or modified.</p>
         <p>You should manage retained backup files separately where information contained within them is no longer required.</p>
+        <p>A protected backup can only be restored with its passphrase. If the passphrase is lost, the information in that backup cannot be recovered by anyone, including the developer.</p>
         <h3 id="clearing-application-data-and-uninstallation">14.5 Clearing application data and uninstallation</h3>
         <p>You may remove application-managed local data by clearing Rooftree's application storage or uninstalling the application, subject to the behaviour of your device and operating system.</p>
         <p>These actions do not necessarily delete:</p>
@@ -448,13 +471,15 @@
         <p>Rooftree is not a managed cloud backup or document preservation service.</p>
         <p>If your device is lost, damaged, reset, stolen or otherwise becomes inaccessible, your locally stored information may be permanently lost unless a usable backup exists.</p>
         <p>Rooftree cannot recover information from an inaccessible device for which no usable backup exists.</p>
+        <p>A protected backup is usable only with its passphrase. Rooftree cannot recover, reset or bypass a forgotten passphrase, so a protected backup whose passphrase is lost cannot be restored.</p>
         <p>A backup stored solely on the same physical device does not necessarily protect against device loss, theft or failure.</p>
         <p>You are encouraged to:</p>
         <ul>
         <li>Create regular backups.</li>
         <li>Save backups outside Rooftree's application-managed storage.</li>
         <li>Retain suitable copies independently of your primary device.</li>
-        <li>Protect backups against unauthorised access.</li>
+        <li>Protect backups against unauthorised access, for example by using passphrase protection.</li>
+        <li>Keep a record of each backup passphrase somewhere safe, separate from your device.</li>
         <li>Periodically confirm that important backups remain accessible and usable.</li>
         </ul>
         <p>Application backup validation and integrity checks can help identify certain problems but cannot guarantee that a backup will remain available or recoverable under all circumstances.</p>
