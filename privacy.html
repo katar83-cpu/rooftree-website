@@ -26,7 +26,7 @@
   <!--
     GENERATED FILE: do not edit by hand.
     Made by tools/sync-privacy.ps1 from the app repo's "Rooftree Privacy Policy v1.2.md"
-    (SHA-256 c657d6b75eef19ed2bb566593e59687102979a8741d2411981f1a2098acf9180).
+    (SHA-256 2b3b4c48daa2b74f87b2df6cbc14caea696b5732bc5cb7156a48aea4fc7c081a).
     To change the policy, edit that file in the app repo, then run:
       pwsh tools/sync-privacy.ps1
   -->
@@ -244,7 +244,7 @@
         <p>On the pages where you enter a passphrase, Rooftree asks your keyboard to turn off suggestions, autocorrect and learning from what you type, turns off autofill for the passphrase boxes, and blocks screenshots of those pages (they also appear blank in the list of recent apps). Rooftree cannot control what your keyboard or other applications on your device do.</p>
         <p><strong>If you forget or lose the passphrase, the protected backup cannot be opened by anyone, including the developer.</strong> Rooftree cannot recover or reset a passphrase. We recommend writing it down and keeping it somewhere safe, separate from your device. Before your first protected backup, Rooftree asks you to confirm that you understand this.</p>
         <p>After creating a protected backup, Rooftree opens it again with your passphrase and checks it before reporting that the backup was created. If that check fails, the file is deleted and you are told.</p>
-        <p>While a protected backup is being created, Rooftree briefly holds an unencrypted copy of the backup in its private application storage on your device: the backup before it is encrypted, and the copy it opens again for the check. Each is deleted as soon as that step is finished, or straight away if the backup is cancelled or fails. If the application is closed unexpectedly while a backup is being created, the copy opened for the check is deleted the next time Rooftree starts, and the copy made before encryption is deleted when your next backup is created.</p>
+        <p>While a protected backup is being created, Rooftree briefly holds an unencrypted copy of the backup in its private application storage on your device: the backup before it is encrypted, and the copy it opens again for the check. Each is deleted as soon as that step is finished, or straight away if the backup is cancelled or fails. If the application is closed unexpectedly while a backup is being created, anything left over from creating it is deleted the next time Rooftree starts.</p>
         <p>When you open a protected backup to check or restore it, Rooftree creates a temporary unencrypted copy in its private application storage on your device. That copy is deleted when you leave the check or restore, and any copy left behind (for example, if the application is closed unexpectedly) is deleted the next time Rooftree starts.</p>
         <p>Passphrase protection protects the contents of the backup file. It does not:</p>
         <ul>
