@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <!--
+    The Polish home page. tools/export-public.ps1 publishes the Polish section
+    (this page and pl/website-privacy.html) only together with the Polish
+    privacy policy and Regulamin pages, which are built from final sources.
+    The English home page (site/index.html) links here ("Polski" and the same
+    three hreflang tags as below); the export refuses if either side loses its link.
+  -->
+  <title>Rooftree: cyfrowy dziennik Twojego domu</title>
+  <meta name="description" content="Zapisuj remonty, naprawy i koszty w jednym miejscu. Bez konta i internetu.">
+  <link rel="canonical" href="https://rooftree.uk/pl/">
+  <link rel="alternate" hreflang="en-GB" href="https://rooftree.uk/">
+  <link rel="alternate" hreflang="pl" href="https://rooftree.uk/pl/">
+  <link rel="alternate" hreflang="x-default" href="https://rooftree.uk/">
+  <!-- Sharing previews: see the note in index.html about the image. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rooftree">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Rooftree: cyfrowy dziennik Twojego domu">
+  <meta property="og:description" content="Zapisuj remonty, naprawy i koszty w jednym miejscu. Bez konta i internetu.">
+  <meta property="og:url" content="https://rooftree.uk/pl/">
+  <meta property="og:image" content="https://rooftree.uk/assets/brand/rooftree-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Rooftree: zarys domu z liściem i napis w języku angielskim: Your home. Your history. Your data.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do głównej treści</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="./" aria-label="Rooftree – strona główna">
+        <svg class="mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <g class="mark-stroke" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 64 L60 30 L104 64" stroke-width="10"/>
+            <path d="M30 56 V100 H90 V56" stroke-width="8"/>
+          </g>
+          <path class="mark-leaf" d="M60 28 C58 14 70 4 88 6 C88 20 76 30 60 28 Z"/>
+        </svg>
+        <span class="wordmark"><span class="roof">roof</span><span class="tree">tree</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Menu główne">
+        <ul>
+          <li><a href="./" aria-current="page">Strona główna</a></li>
+          <li><a href="privacy">Polityka prywatności</a></li>
+          <li><a href="../" hreflang="en-GB" lang="en-GB">English</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <section class="hero wide" aria-labelledby="page-title">
+        <svg class="mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <g class="mark-stroke" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 64 L60 30 L104 64" stroke-width="10"/>
+            <path d="M30 56 V100 H90 V56" stroke-width="8"/>
+          </g>
+          <path class="mark-leaf" d="M60 28 C58 14 70 4 88 6 C88 20 76 30 60 28 Z"/>
+        </svg>
+        <h1 id="page-title"><span class="wordmark"><span class="roof">roof</span><span class="tree">tree</span></span></h1>
+        <p class="tagline">Twój dom. Twoja historia. Twoje dane.</p>
+        <p class="lead hero-lead">Cyfrowy dziennik Twojego domu. Zapisuj remonty, naprawy, przeglądy, koszty i ważne dokumenty w jednym miejscu.</p>
+        <p class="status">Wkrótce na Androida</p>
+      </section>
+
+      <!-- Screenshots: none yet, as on the English home page. -->
+
+      <section class="wide" aria-labelledby="what-title">
+        <h2 id="what-title" class="visually-hidden">Do czego służy Rooftree</h2>
+        <ul class="points grid cols-3">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2"/><path d="M9 11h6"/><path d="M9 15h4"/></svg>
+            <div>
+              <h3>Zapisuj historię swojego domu</h3>
+              <p>Remonty, naprawy i modernizacje.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 2h9l4 4v16H6z"/><path d="M14 2v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>
+            <div>
+              <h3>Wszystko w jednym miejscu</h3>
+              <p>Faktury, certyfikaty i zdjęcia.</p>
+            </div>
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+            <div>
+              <h3>Pamiętaj o przeglądach i serwisach</h3>
+              <p>Ważne terminy i przypomnienia.</p>
+            </div>
+          </li>
+        </ul>
+        <!-- The Features page exists in English only. -->
+        <p><a href="../features" hreflang="en-GB">Zobacz wszystkie funkcje (po angielsku)</a></p>
+      </section>
+
+      <section class="wide" aria-labelledby="private-title">
+        <h2 id="private-title">Prywatność przede wszystkim</h2>
+        <ul class="ticks">
+          <li>Bez konta.</li>
+          <li>Bez reklam.</li>
+          <li>Bez śledzenia.</li>
+          <li>Ty decydujesz, co i kiedy udostępniasz.</li>
+          <li>Twoje dane pozostają na Twoim urządzeniu.</li>
+        </ul>
+        <p>Przeczytaj <a href="privacy">politykę prywatności</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav aria-label="Stopka">
+        <ul>
+          <li><a href="./">Strona główna</a></li>
+          <li><a href="privacy">Polityka prywatności</a></li>
+          <li><a href="terms">Regulamin</a></li>
+          <li><a href="website-privacy">Zasady prywatności na stronie internetowej</a></li>
+        </ul>
+      </nav>
+      <p>© 2026 Rooftree</p>
+    </div>
+  </footer>
+</body>
+</html>

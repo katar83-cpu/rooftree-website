@@ -9,6 +9,9 @@
   <title>Privacy policy: Rooftree</title>
   <meta name="description" content="The privacy policy for the Rooftree Android app: no account, no servers holding your records, no advertising or tracking.">
   <link rel="canonical" href="https://rooftree.uk/privacy">
+  <link rel="alternate" hreflang="en-GB" href="https://rooftree.uk/privacy">
+  <link rel="alternate" hreflang="pl" href="https://rooftree.uk/pl/privacy">
+  <link rel="alternate" hreflang="x-default" href="https://rooftree.uk/privacy">
   <!-- Sharing previews: see the note in index.html about the image. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rooftree">
@@ -25,8 +28,8 @@
   <link rel="stylesheet" href="css/site.css">
   <!--
     GENERATED FILE: do not edit by hand.
-    Made by tools/sync-privacy.ps1 from the app repo's "Rooftree Privacy Policy v1.6.md"
-    (SHA-256 fe48ca224ba8f61f6e1687243c5584542d6ab2b8d71eeecf4a85ba4b31ebdf08).
+    Made by tools/sync-privacy.ps1 from the app repo's "Rooftree Privacy Policy v1.7.md"
+    (SHA-256 9c1c880ea4c15a5e83b3c4c1e9c9bc5038a9a7b8f5d73103d7bea305a91090a7).
     To change the policy, edit that file in the app repo, then run:
       pwsh tools/sync-privacy.ps1
   -->
@@ -52,6 +55,7 @@
           <li><a href="features">Features</a></li>
           <li><a href="support">Support</a></li>
           <li><a href="privacy" aria-current="page">Privacy</a></li>
+          <li><a href="pl/privacy" hreflang="pl" lang="pl">Polski</a></li>
         </ul>
       </nav>
     </div>
@@ -61,10 +65,10 @@
     <div class="wrap">
       <article class="policy">
         <h1 id="rooftree-privacy-policy">Rooftree – Privacy Policy</h1>
-        <p class="policy-meta">Version 1.6. Last revised 18 December 2026.</p>
-        <p><strong>Version:</strong> 1.6<br />
-        <strong>Last revised:</strong> 18 December 2026<br />
-        <strong>Effective date:</strong> 18 December 2026<br />
+        <p class="policy-meta">Version 1.7. Last revised 19 December 2026.</p>
+        <p><strong>Version:</strong> 1.7<br />
+        <strong>Last revised:</strong> 19 December 2026<br />
+        <strong>Effective date:</strong> 19 December 2026<br />
         <strong>Application:</strong> Rooftree (uk.rooftree.app)<br />
         <strong>Website:</strong> <a href="https://rooftree.uk">https://rooftree.uk</a><br />
         <strong>Privacy contact:</strong> privacy@rooftree.uk</p>
@@ -73,6 +77,7 @@
         <li><strong>No account.</strong> Rooftree does not require registration or a user profile.</li>
         <li><strong>No servers holding your records.</strong> Your property information is stored and processed locally on your device.</li>
         <li><strong>You control sharing.</strong> Rooftree does not automatically transmit your property records. You decide when to export, back up or share them.</li>
+        <li><strong>Support and contact.</strong> If you write to us, we receive your message and any attachments. Never send us your backup passphrase or recovery key (see section 16).</li>
         </ul>
         <p>No advertising. No tracking. No sale of personal information.</p>
         <p><strong>Your home. Your history. Your data.</strong></p>
@@ -262,7 +267,7 @@
         <p>Rooftree does not store your secret recovery key. It retains only the corresponding public key, a short key ID and the date it was set up, in its private application storage on your device. The public key allows Rooftree to protect new backups but cannot be used to open them. These details are kept in one small file, which also records whether Rooftree has offered to set up a recovery key. This file is not included in any backup, restoring a backup neither brings it back nor replaces it, and it is not sent anywhere. Clearing Rooftree's application storage or uninstalling Rooftree removes it; the recovery key you wrote down still opens the backups made with it.</p>
         <p>The page that shows the recovery key, including the step where you type it back, has no option to copy or share the key. Rooftree uses Android's security features to prevent screenshots and to conceal the page in the recent applications view.</p>
         <p>On the pages where you type a recovery key, Rooftree asks your keyboard to turn off suggestions, autocorrect and learning from what you type, and turns off autofill for the recovery key box. Rooftree uses Android's security features to prevent screenshots and to conceal the page in the recent applications view.</p>
-        <p>A protected backup can be opened using its passphrase or the recovery key associated with that backup, if one was configured when it was created. <strong>Protected backups made before you set up a recovery key, including those made with earlier versions of Rooftree, can be opened only with their passphrase.</strong> If you replace your recovery key with a new one, backups you have already made are not changed: they still open with their passphrase or the old key.</p>
+        <p>A protected backup can be opened using its passphrase or the recovery key associated with that backup, if one was configured when it was created. <strong>Protected backups made before you set up a recovery key, including those made with earlier versions of Rooftree, can be opened only with their passphrase.</strong> If you replace your recovery key with a new one, backups you have already made are not changed: they still open with their passphrase or the old key. The new key will not open them.</p>
         <p>Anyone who has a protected backup file and either its passphrase or the recovery key associated with it can open it. We recommend keeping the recovery key as safely as the passphrase, separate from your device.</p>
         <p><strong>If you lose your passphrase and do not have the corresponding recovery key, the backup cannot be recovered, including by the developer.</strong></p>
         <p>If you restore a protected backup onto a device that has no recovery key, Rooftree tells you that new protected backups made there can be opened only with their passphrase until you enter your existing recovery key or set up a new one.</p>
@@ -270,7 +275,7 @@
         <h4 id="unprotected-backups">Unprotected backups</h4>
         <p>You may choose to create a backup without a passphrase. Rooftree shows a warning before you do so.</p>
         <p><strong>An unprotected backup is not encrypted or password-protected by Rooftree. Anyone who obtains the file can read everything in it,</strong> including private notes and photographs with their original location information.</p>
-        <p><strong>Backups created with Rooftree 0.9.0 or earlier are not protected, and neither is any backup made with protection switched off.</strong> They remain unprotected, can still be restored, and remain readable by anyone who obtains the file. Rooftree cannot add protection to an existing backup file; to replace one, create a new protected backup and delete the older file yourself.</p>
+        <p><strong>Backups created with Rooftree 0.9.0 or earlier are not protected, and neither is any backup made with protection switched off.</strong> They remain unprotected, can still be restored, and remain readable by anyone who obtains the file. Rooftree cannot add protection to an existing backup file; to replace one, create a new protected backup, check it and delete the older file yourself.</p>
         <h4 id="exports-and-handover-files">Exports and handover files</h4>
         <p>Exported records and property handover files are not encrypted or password-protected by Rooftree unless the relevant feature explicitly states otherwise.</p>
         <h4 id="general">General</h4>
@@ -285,7 +290,7 @@
         <p>If you tap &quot;Add to phone contacts&quot;, Rooftree opens the new contact screen of the contacts application on your device, filled in with the same details. You save the contact there. Rooftree does not save it for you.</p>
         <p>Once shared or saved, the contact details are handled by the application you used, and by any account it syncs with, under their own privacy policies.</p>
         <h3 id="adding-a-reminder-or-planned-job-to-your-calendar">5.4 Adding a reminder or planned job to your calendar</h3>
-        <p>If you tap &quot;Add to calendar&quot; on a reminder or a planned job, Rooftree opens the calendar application on your device with a new event filled in. The event holds the title, the date (and, for a reminder, the time you receive reminder notifications), the words &quot;From Rooftree&quot;, and the property's name and the area if there are any. Rooftree does not add notes, costs, contractor details or the property's address, although the title, property name or area name may itself contain such information.</p>
+        <p>If you tap &quot;Add to calendar&quot; on a reminder or a planned job, Rooftree opens the calendar application on your device with a new event filled in. The event holds the title, the date (and, for a reminder, the time you receive reminder notifications), the words &quot;From Rooftree&quot; (shown in the application's language), and the property's name and the area if there are any. Rooftree does not add notes, costs, contractor details or the property's address, although the title, property name or area name may itself contain such information.</p>
         <p>You save the event there. Rooftree does not save it for you.</p>
         <p>Once saved, the event is handled by that calendar application and any account it syncs with, under their own privacy policies. The calendar application may show the event's title in its own notifications. Changing or deleting the reminder or job in Rooftree does not change or delete the event.</p>
         <h2 id="property-handovers-and-imported-information">6. Property handovers and imported information</h2>
@@ -307,7 +312,7 @@
         </ul>
         <p>Where supported, the person creating the handover may explicitly choose to include these categories.</p>
         <p>Quotations from contractors, and documents attached to them, are never included in handover packs.</p>
-        <p>Area photos are included only when the separate &quot;Area photos&quot; setting is switched on. It is off by default, and you choose each photo one by one. Each area photo is included with its caption and the day it was taken, as a cleaned copy with GPS and other EXIF information removed (only the photo's orientation is kept). The original stays on your device, and you can preview the exact copy before the pack is created.</p>
+        <p>Area photos are included only when the separate &quot;Include area photos&quot; switch is switched on. It is off by default, and you choose each photo one by one. Each area photo is included with its caption and the day it was taken, as a cleaned copy with GPS and other EXIF information removed (only the photo's orientation is kept). The original stays on your device, and you can preview the exact copy before the pack is created.</p>
         <p>Notes on areas are included only when notes are switched on, only for areas already in the pack, and each can be unticked. Area photos inherited from an earlier owner are included only when &quot;Pass on inherited records&quot; is switched on.</p>
         <p>The original area photo, its location and camera details, local file names and identifiers, when a photo was added on your device, deleted photos or areas, and anything not ticked are never included.</p>
         <p>The property address forms part of the handover information and is included within the handover pack.</p>
@@ -317,7 +322,7 @@
         <h3 id="historical-information-and-provenance">6.2 Historical information and provenance</h3>
         <p>Information received from a previous owner or another third party may include historical maintenance records, documents, statements, opinions and reviews created by that person.</p>
         <p>Imported historical contractor reviews are distinguished from reviews created by the receiving user, allowing the origin of those reviews to be understood.</p>
-        <p>Imported area photos are marked &quot;Previous owner&quot; (or &quot;Earlier owner&quot; if they came to the previous owner from someone before them). Imported area notes become the receiving user's own notes, and the receiving user is told this once during the import.</p>
+        <p>Imported area photos are marked &quot;Previous owner&quot; (or &quot;Earlier owner&quot; if they came to the previous owner from someone before them). Imported area notes become the receiving user's own notes, and the receiving user is told this during the import.</p>
         <p>Rooftree does not independently verify the factual accuracy, authenticity, completeness or legal status of information supplied by users or contained in imported files.</p>
         <p>Technical file integrity checks do not establish that the underlying information is accurate, truthful or suitable for reliance.</p>
         <h3 id="responsibility-for-disclosure">6.3 Responsibility for disclosure</h3>
@@ -351,7 +356,7 @@
         <p>Metadata removal does not guarantee that a photograph is anonymous or that it contains no identifying information.</p>
         <p>The visible contents of a photograph may reveal a property address, vehicle registration, individual, security arrangement or other sensitive information even when geographic metadata has been removed.</p>
         <h3 id="documents-and-other-files">7.4 Documents and other files</h3>
-        <p>Rooftree does not sanitise or remove metadata from documents.</p>
+        <p>Rooftree does not remove metadata from documents, and does not automatically anonymise them or otherwise treat them to remove confidential information.</p>
         <p>Documents, including PDFs and other file formats, may contain:</p>
         <ul>
         <li>Author names and contact information.</li>
@@ -394,7 +399,7 @@
         <p>Property names, property addresses, individual reminder titles and the contents of maintenance records are not included in reminder notification content.</p>
         <p>This applies to notifications displayed both while the device is locked and while it is unlocked.</p>
         <p>Android and your device settings determine whether notifications are displayed, concealed or otherwise restricted.</p>
-        <p>You can manage notification permissions and visibility through your device settings.</p>
+        <p>You can manage notification permissions and visibility through your device settings. Your calendar application has its own notification settings (see section 5.4).</p>
         <h3 id="internet-and-location-access">9.3 Internet and location access</h3>
         <p>The offline release of Rooftree does not request Android's internet access permission.</p>
         <p>Rooftree does not request access to your device's physical location.</p>
@@ -445,7 +450,7 @@
         <p>Application-managed information benefits from the storage and access protections provided by the operating system, where applicable.</p>
         <p>Rooftree also uses local data and file integrity mechanisms to support application reliability.</p>
         <p>These mechanisms are not equivalent to encryption, authentication of the original information or independent verification of its accuracy.</p>
-        <p>Rooftree does not claim to provide independent application-level encryption of its database, photographs or documents as they are stored on your device.</p>
+        <p>Rooftree does not encrypt its database, photographs or documents at application level as they are stored on your device. Any encryption provided by your device or operating system is separate from Rooftree.</p>
         <p>Backup files can be protected with a passphrase you choose, in which case Rooftree encrypts the backup file before it is saved (see section 5.2). Unprotected backups (including every backup created with Rooftree 0.9.0 or earlier) and handover files are not encrypted by Rooftree.</p>
         <p>The security of locally stored information may be affected by factors including:</p>
         <ul>
@@ -473,7 +478,7 @@
         <p>Deleting a property without selecting permanent deletion does not constitute permanent removal of its associated information.</p>
         <h3 id="permanent-deletion">14.3 Permanent deletion</h3>
         <p>Where permanent deletion is available, it removes the relevant records and associated application-managed files from Rooftree's active local records, subject to the technical limitations of the device, operating system and storage system.</p>
-        <p>Permanent deletion does not necessarily remove copies retained within existing backups, recovery information or other independently stored files.</p>
+        <p>Permanent deletion does not remove or change backup files you have already saved. It also does not necessarily remove copies retained within recovery information or other independently stored files.</p>
         <p>Rooftree does not provide secure forensic erasure of storage media and cannot guarantee that deleted information is unrecoverable using specialist techniques.</p>
         <h3 id="backups-and-recovery-copies">14.4 Backups and recovery copies</h3>
         <p>Rooftree may create local safety copies or recovery information to protect against accidental data loss and allow certain operations to be reversed.</p>
@@ -482,7 +487,7 @@
         <p>You should manage retained backup files separately where information contained within them is no longer required.</p>
         <p>A protected backup can be opened using its passphrase or the recovery key associated with that backup, if one was configured when it was created. If you lose your passphrase and do not have the corresponding recovery key, the backup cannot be recovered, including by the developer.</p>
         <h3 id="clearing-application-data-and-uninstallation">14.5 Clearing application data and uninstallation</h3>
-        <p>You may remove application-managed local data by clearing Rooftree's application storage or uninstalling the application, subject to the behaviour of your device and operating system.</p>
+        <p>You may remove application-managed local data by clearing Rooftree's application storage or uninstalling the application, subject to the behaviour of your device and operating system. If you want to keep your records, save a backup outside Rooftree's application storage before doing either.</p>
         <p>These actions do not necessarily delete:</p>
         <ul>
         <li>Previously exported files.</li>
@@ -494,7 +499,7 @@
         <li>Copies retained through independent operating system backup, migration or recovery functionality.</li>
         </ul>
         <p>You must manage these copies separately.</p>
-        <p>Because Rooftree does not maintain a server-side copy of your property records, there is no Rooftree account or central property database requiring a separate account or property deletion request.</p>
+        <p>Because Rooftree does not maintain a server-side copy of your property records, there is no Rooftree account or central property database requiring a separate account or property deletion request. Information about correspondence with us is covered in section 16.</p>
         <h2 id="data-recovery-and-availability">15. Data recovery and availability</h2>
         <p>Rooftree is not a managed cloud backup or document preservation service.</p>
         <p>If your device is lost, damaged, reset, stolen or otherwise becomes inaccessible, your locally stored information may be permanently lost unless a usable backup exists.</p>
@@ -527,7 +532,7 @@
         </ul>
         <p>We may also receive information relating to other individuals where it is contained within material you provide.</p>
         <p>Providing support information is voluntary. However, we may be unable to investigate or resolve certain issues without sufficient relevant information.</p>
-        <p>This information is separate from the property records stored locally within the application.</p>
+        <p>This information is separate from the property records stored locally within the application. Contacting us does not give us access to your device.</p>
         <h3 id="purposes-and-lawful-bases">16.2 Purposes and lawful bases</h3>
         <p>Where applicable data protection legislation applies, we process support correspondence on the basis of our legitimate interests in:</p>
         <ul>
@@ -546,7 +551,7 @@
         <p>Never send us your backup passphrase or recovery key. Rooftree support will never ask you to disclose either of them.</p>
         <p>Where possible, remove or anonymise personal and confidential information before sending screenshots, files or other diagnostic material.</p>
         <h3 id="recipients-and-service-providers">16.4 Recipients and service providers</h3>
-        <p>Support email sent to Rooftree addresses is received through an email-alias forwarding service, SimpleLogin (operated by Proton and based in Switzerland), and is delivered to the developer's own mailbox, which is hosted by Google (Gmail). Replies sent from Rooftree addresses are routed through the same service. These providers, including Google as the host of the developer's mailbox, act on our behalf to deliver and store email and may process the content of your message and your email address for that purpose.</p>
+        <p>Support email sent to Rooftree addresses is received through an email-alias forwarding service, SimpleLogin (operated by Proton and based in Switzerland), and is delivered to the developer's own mailbox, which is hosted by Google (Gmail). Replies sent from Rooftree addresses are routed through the same service. In doing so, these providers, including Google as the host of the developer's mailbox, may process your email address and the content of your message in order to route, deliver and store email.</p>
         <p>Access to correspondence is restricted to those who require it for the relevant purposes.</p>
         <p>Where reasonably necessary and lawful, information may also be disclosed to professional advisers, regulatory authorities, law enforcement bodies or other persons to whom disclosure is required by law.</p>
         <p>We do not sell support correspondence or disclose it to advertising networks or data brokers.</p>
@@ -561,7 +566,7 @@
         <li><a href="https://policies.google.com/privacy?hl=en-GB">Google Privacy Policy</a></li>
         <li><a href="https://policies.google.com/privacy/frameworks?hl=en-GB">Google Data Transfer Frameworks</a></li>
         </ul>
-        <p>Information about applicable international transfer safeguards may also be requested using the privacy contact details below.</p>
+        <p>Information about applicable international transfer safeguards, and how to obtain a copy of them, may also be requested using the privacy contact details below.</p>
         <p>These international processing arrangements relate to correspondence with the developer and do not involve the automatic transmission of property records stored within Rooftree.</p>
         <h3 id="retention">16.6 Retention</h3>
         <p>Support correspondence and associated information are normally retained for up to 12 months following resolution or closure of the relevant enquiry.</p>
@@ -592,12 +597,12 @@
         <li>The right to request restriction of processing.</li>
         <li>The right to data portability, where applicable.</li>
         <li>The right to object to certain processing.</li>
-        <li>The right to withdraw consent where processing is based on consent.</li>
+        <li>The right to withdraw consent where processing is based on consent. Withdrawing consent does not affect the lawfulness of processing carried out before it was withdrawn.</li>
         </ul>
         <p>These rights are subject to the conditions, limitations and exceptions established by applicable law.</p>
         <h3 id="your-right-to-object">18.1 Your right to object</h3>
-        <p>You have the right to object to the processing of your personal information where that processing is based on our legitimate interests, subject to applicable legal conditions.</p>
-        <p>You may exercise this right by contacting us using the details provided below.</p>
+        <p><strong>Where we process your personal information on the basis of our legitimate interests, you may object at any time on grounds relating to your particular situation.</strong></p>
+        <p>You may exercise this right by contacting us using the details provided below. We will consider your objection in accordance with applicable law.</p>
         <h3 id="locally-stored-property-records">18.2 Locally stored property records</h3>
         <p>As Rooftree does not receive or remotely access your locally stored property records, the developer cannot ordinarily fulfil requests requiring remote access to, modification of or deletion of those records.</p>
         <p>You can manage your locally stored records using Rooftree and your device.</p>
@@ -611,12 +616,13 @@
         <p>In the United Kingdom, this is the Information Commissioner's Office (ICO).</p>
         <p><strong>Website:</strong> <a href="https://ico.org.uk/make-a-complaint/">https://ico.org.uk/make-a-complaint/</a><br />
         <strong>Telephone:</strong> 0303 123 1113</p>
-        <p>If you are located outside the United Kingdom, you may also have rights to contact your relevant local data protection authority.</p>
+        <p><strong>In Poland</strong>, if you consider that the processing of your personal information infringes data protection law, you may lodge a complaint with the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO). <a href="https://uodo.gov.pl/pl/526/2464">How to lodge a complaint with the UODO</a> (in Polish)</p>
+        <p>If you are located elsewhere outside the United Kingdom, you may also have rights to contact your relevant local data protection authority.</p>
         <p>Nothing in this Privacy Policy is intended to restrict or waive your statutory data protection rights.</p>
         <h2 id="changes-to-this-privacy-policy">19. Changes to this Privacy Policy</h2>
         <p>This Privacy Policy may be updated to reflect changes in application functionality, technical architecture, legal requirements or data handling practices.</p>
         <p>Each published version will include a version number and effective date.</p>
-        <p>The latest version will be made available through the Rooftree website and within the application.</p>
+        <p>The latest version will be available on the Rooftree website, and you can open it from a link on the application's About screen (see section 9.3).</p>
         <p>Material changes affecting the processing of personal information will be communicated appropriately.</p>
         <p>If future functionality introduces additional collection, transmission or processing of personal information, this Privacy Policy will be updated before that functionality is introduced.</p>
         <p>Any legally required notices, permissions or consent mechanisms will be provided where applicable.</p>
@@ -647,6 +653,7 @@
           <li><a href="features">Features</a></li>
           <li><a href="support">Support</a></li>
           <li><a href="privacy" aria-current="page">Privacy policy</a></li>
+          <li><a href="terms">Terms of Service</a></li>
           <li><a href="website-privacy">Website privacy notice</a></li>
         </ul>
       </nav>
